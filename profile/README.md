@@ -1,4 +1,5 @@
-**Links**
+Links
+------------------------------------
 
 <https://rivt.info> - rivt user manual
 
