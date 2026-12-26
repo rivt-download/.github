@@ -7,11 +7,13 @@ Links
 
 <https://rivtlib.dev> - rivtlib source code 
 
-<https://rivt.download> - rivt downloads (this repo)
+<https://rivt.downloads> - rivt downloads (this repo)
 
-<https://rivt-download.org> - rivt downloads source code
+<https://rivt-download.org> - rivt-downloads organization
 
 <https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
+
+<https://openmodels-engineering.org> - openmodels.engineering organi
 
 
 rivt Distributions
