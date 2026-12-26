@@ -10,3 +10,10 @@ Links
 <https://openmodels.engineering> - rivt and other engineering models and documents
 
 
+rivt Distribution
+-------------------------------------
+
+rivt is distributed for the Win64, macOS and Linux platforms.
+
+
+
