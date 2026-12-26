@@ -4,7 +4,7 @@
 
 <https://rivtlib.dev> - rivtlib source code
 
-<https://rivt.download> - rivt downloads
+<https://rivt.download> - rivt downloads (this repo)
 
 <https://openmodels.engineering> - rivt and other engineering models and documents
 
