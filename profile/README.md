@@ -1,15 +1,20 @@
 Links
 ------------------------------------
 
+Links
+------------------------------------
+
 <https://rivt.info> - rivt user manual
+
+<https://rivtinfo.dev> - rivt user manual source code 
+
+<https://rivtlib.dev> - rivtlib source code 
 
 <https://rivt.download> - rivt downloads (this repo)
 
-<https://openmodels.engineering> - rivt and other engineering models and documents
+<https://rivt-download.org> - rivt downloads source code
 
-<https://rivtinfo.dev> - rivt user manual source code
-
-<https://rivtlib.dev> - rivtlib source code
+<https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
 
 
 rivt Distribution
