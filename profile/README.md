@@ -14,7 +14,7 @@ Links
 <https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
 
 
-rivt Distribution
+rivt Distributions
 -------------------------------------
 
 **rivt** is distributed for the Win64, macOS and Linux platforms.  Click on the platform repo below for the current distribution.
