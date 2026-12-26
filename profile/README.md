@@ -1,9 +1,6 @@
 Links
 ------------------------------------
 
-Links
-------------------------------------
-
 <https://rivt.info> - rivt user manual
 
 <https://rivtinfo.dev> - rivt user manual source code 
@@ -20,7 +17,7 @@ Links
 rivt Distribution
 -------------------------------------
 
-**rivt** is distributed for the Win64, macOS and Linux platforms.
+**rivt** is distributed for the Win64, macOS and Linux platforms.  Click on the platform repo below for the current distribution.
 
 
 
