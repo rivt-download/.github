@@ -13,7 +13,7 @@ Links
 rivt Distribution
 -------------------------------------
 
-rivt is distributed for the Win64, macOS and Linux platforms.
+**rivt** is distributed for the Win64, macOS and Linux platforms.
 
 
 
