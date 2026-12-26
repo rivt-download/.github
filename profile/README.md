@@ -1,7 +1,7 @@
 
 https://rivt.info
 
-https:/rivtlib.dev
+https://rivtlib.dev
 
 https://rivt.download
 
