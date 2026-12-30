@@ -12,6 +12,8 @@ rivt Distributions
 
 [rivt-linux](https://github.com/rivt-download/rivt-linux)
 
+[Example 1 - Basic rivt Doc](https://github.com/rivt-download/rivt-example-01)
+
 </div>
 
 
