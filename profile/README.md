@@ -2,7 +2,7 @@
 rivt Distributions
 -------------------------------------
 
-**rivt** is distributed for the Win64, macOS and Linux platforms.  Click on the platform repo below for the current download.
+**rivt** is distributed for Win64, macOS and Linux platforms.  Click on the platform repo below for the current download.
 
 <div align="center">
 
