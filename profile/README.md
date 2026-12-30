@@ -6,19 +6,21 @@ rivt Distributions
 
 <div align="center">
 
-[rivt-Win64](https://github.com/rivt-download/rivt-win64)
+[download rivt-Win64](https://github.com/rivt-download/rivt-win64)
 
-[rivt-macOS](https://github.com/rivt-download/rivt-macOS)
+[download rivt-macOS](https://github.com/rivt-download/rivt-macOS)
 
-[rivt-linux](https://github.com/rivt-download/rivt-linux)
+[download rivt-linux](https://github.com/rivt-download/rivt-linux)
 
-[Example 1 - Basic rivt Doc](https://github.com/rivt-download/rivt-example-01)
+[download Example 1 - Basic rivt Doc (included in distro](https://github.com/rivt-download/rivt-example-01)
 
 </div>
 
 
 Links
 ------------------------------------
+
+<https://openmodels.engineering> - A project for writing and sharing basic engineering models and documents
 
 <https://rivt.info> - rivt user manual
 
@@ -27,8 +29,6 @@ Links
 <https://rivt.tools> - rivt-tool repos
 
 <https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
-
-<https://openmodels-engineering.org> - openmodels-engineering repos
 
 <https://rivtinfo.dev> - rivt user manual source code 
 
