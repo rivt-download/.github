@@ -12,7 +12,7 @@ rivt Distributions
 
 [download rivt-linux](https://github.com/rivt-download/rivt-linux)
 
-[download Example 1 - Basic rivt Doc (included in distro](https://github.com/rivt-download/rivt-example-01)
+[download Example 1 - Basic rivt Doc (included in distro)](https://github.com/rivt-download/rivt-example-01)
 
 </div>
 
